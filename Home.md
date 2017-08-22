@@ -1,3 +1,3 @@
 # Watch OS Notes
 
-- WatchKit uses .setText `textLabel.setText("🏃💨")` 
+- WatchKit uses .setText `textLabel.setText("🏃💨")` Watch OS general rule is properties are read only, you cannot set them. Many properties can only be changed on the storyboard -> check the documentation.
